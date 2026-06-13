@@ -1,7 +1,3 @@
 # Hello, I'm Chafy! 👋
 
-I am a developer focused on **Cloud Infrastructure** 
-
-I enjoy building scalable systems and optimizing AWS environments.
-
-https://www.linkedin.com/in/ahmed-abdelshafy-/
+Aspiring Cloud Engineer | DevOps Enthusiast | Linux & Automation | German & English Technical Support Background | Al-Azhar University Graduate
