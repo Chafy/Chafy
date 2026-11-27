@@ -1,23 +1,41 @@
-Cloud & DevOps Engineer transitioning from technical support into infrastructure and automation.
+# Hi, I'm Ahmed Abdelshafy 👋
 
-I have hands-on experience with AWS, Docker, Kubernetes, Terraform, Ansible, Linux, and Python through intensive training and real projects, including:
+**Cloud & DevOps Engineer** | German (B2+) & English
 
-• Automated multi-tier AWS deployments using Python (Boto3) with rollback logic
+I'm a hands-on Cloud & DevOps Engineer transitioning from technical support into infrastructure and automation. I build real projects that solve production-style problems.
 
-• Multi-container applications using Docker Compose (Flask + Redis)
+### 🚀 Featured Project
 
-• Custom Docker images and containerized web applications with Nginx
+**[Multi-Tenant AWS EKS Architecture](https://github.com/Chafy/k8s-multitenant-eks)**  
+Production-pattern multi-tenant Kubernetes setup on AWS EKS featuring:
+- Namespace isolation + Node Affinity / Taints & Tolerations
+- Hybrid storage (EFS CSI ReadWriteMany + EBS CSI ReadWriteOnce)
+- Cross-namespace NGINX Ingress routing via ExternalName Services
+- Automated X.509 certificate + namespace-scoped RBAC
+- Cleanup automation to avoid orphaned cloud resources
 
-Previously worked for 1.5+ years as a bilingual Technical Support Representative (German & English), where I developed strong troubleshooting, communication, and problem-solving skills.
+### 🛠️ Tech Stack
 
-Passionate about cloud infrastructure, automation, and continuous learning. Open to remote Cloud / DevOps opportunities in Europe.
+`Kubernetes` `AWS EKS` `Docker` `Terraform` `Ansible` `Python` `Bash` `GitLab CI/CD` `Linux` `NGINX`
 
-German (Professional) | English (Fluent) | Arabic (Native)
+### 📌 Other Projects
 
+- [Automated Multi-Tier AWS Deployment (Python + Boto3)](https://github.com/Chafy/AWS-multi-tier-deployment-PY)
+- [Multi-Container Flask + Redis with Docker Compose](https://github.com/Chafy/Dcoker-project-3)
+- [Custom Nginx Docker Image](https://github.com/Chafy/Docker-Project02)
 
+### 💼 Background
 
-Cairo, Egypt
+- 1.5+ years bilingual Technical Support (German & English) at Concentrix
+- Intensive DevOps & Cloud training (Dolphin 8) covering Linux, Docker, Kubernetes, Terraform, Ansible, and AWS
+- Currently deepening Ansible + AWS SAA-C03 path
 
-Phone: +20 105 092 5737
+### 🌍 Open to
 
-LinkedIn: www.linkedin.com/in/ahmed-abdelshafy-
+Relocation / Remote / Hybrid roles
+
+---
+
+📧 ahmed.abdelschafy@gmail.com  
+📱 +20 105 092 5737  
+🔗 [LinkedIn](https://www.linkedin.com/in/ahmed-abdelshafy-/)
